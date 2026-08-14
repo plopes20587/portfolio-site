@@ -61,6 +61,13 @@ export const projectConfigs: Record<string, ProjectConfig> = {
     thumbnail: cellebriteThumbnail,
     heroImage: cellebriteHeroImage,
   },
+  "straight-talk-do-migration": {
+    gradientFrom: "#7C2D12",
+    gradientTo: "#F97316",
+    gridPatternUrl: "/images/grid-pattern.png",
+    // No thumbnail/hero assets yet — card and hero render placeholders until images are added
+    thumbnail: "",
+  },
   "senegence-redesign": {
     gradientFrom: "#002A30",
     gradientTo: "#00D3F2",
