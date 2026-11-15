@@ -222,7 +222,7 @@ export const caseStudies: CaseStudy[] = [
     title: "Walmart Family Mobile Digital Obsessed",
     blurb:
       "Designing single-line activation and the order confirmation page for Walmart Family Mobile's move to Verizon's DO platform, so customers leave with a working phone.",
-    tags: ["Retail Partnership", "Onboarding", "Platform Migration"],
+    tags: ["Onboarding", "Subscription", "Platform Migration"],
     // No metrics yet: the project hasn't launched
     metricsSubtitle:
       "This project hasn't launched, so there are no results to report. Engineering build starts in early 2027, and commercial launch is set for June 2027. After launch I'll watch how many customers finish activation in one session, how many reach a working phone without contacting support, and how often customers open the SIM install accordions.",
