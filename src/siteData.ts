@@ -6,6 +6,13 @@ import stAfterSolution from "./assets/images/verizon-straight-talk-7day/ST after
 import stPrototypeVideo from "./assets/images/verizon-straight-talk-7day/ST-Prototype.mp4";
 import stMobileMockup from "./assets/images/verizon-straight-talk-7day/ST-Mobile-Mockup.png";
 import sgAfterSolution from "./assets/images/senegence-redesign/SeneGence after-solution.png";
+import stDoFlowComparison from "./assets/images/verizon-straight-talk-DO/ST-DO-BA Flow Comparison 1600x1200.png";
+import stDoBeforeAfterDashboard from "./assets/images/verizon-straight-talk-DO/ST-DO-BA Dashboard 1600x1200.png";
+import stDoBeforeAfterRefillPlp from "./assets/images/verizon-straight-talk-DO/ST-DO-BA Refill PLP 1600x1200.png";
+import stDoBeforeAfterCheckout from "./assets/images/verizon-straight-talk-DO/ST-DO-BA Checkout 1600x1200.png";
+import stDoDashboard from "./assets/images/verizon-straight-talk-DO/ST-DO-Dashboard 1600x1200.png";
+import stDoMiniCart from "./assets/images/verizon-straight-talk-DO/ST-DO-Mini Cart 1600x1200.png";
+import stDoRefillPlp from "./assets/images/verizon-straight-talk-DO/ST-DO-Refill PLP 1600x1200.png";
 import type { CaseStudy } from "./types";
 
 // Contact email - centralized for easy updates
@@ -24,7 +31,7 @@ export const caseStudies: CaseStudy[] = [
     slug: "straight-talk-do-migration",
     title: "Straight Talk Digital Obsessed",
     blurb:
-      "Rebuilding single-line refill for Straight Talk's move to Verizon's DO platform, from a scattered multi-page flow to 2 to 3 steps.",
+      "Rebuilding single-line refill for Straight Talk's move to Verizon's DO platform, from eight legacy screens to 2 to 3 steps.",
     tags: ["B2C", "eCommerce", "Platform Migration"],
     metrics: [
       {
@@ -34,7 +41,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         label:
-          "steps from dashboard to Mini Cart, down from a scattered multi-page legacy flow",
+          "steps from dashboard to Mini Cart, down from eight legacy screens",
         value: "2–3",
       },
       {
@@ -50,6 +57,42 @@ export const caseStudies: CaseStudy[] = [
     ],
     metricsSubtitle:
       "Straight Talk's DO refill flow hadn't launched at time of writing, so impact combines a confirmed legacy baseline with a benchmark from Total Wireless, the first brand through the same migration, with a comparable or stronger lift expected.",
+    imageSections: [
+      {
+        placement: "after-problem",
+        images: [
+          {
+            src: stDoFlowComparison,
+            alt: "Eight legacy refill screens compared with the three-screen DO refill path",
+            caption:
+              "Legacy refill vs. the DO path. Eight screens down to 2 to 3 steps from the dashboard.",
+          },
+        ],
+      },
+      {
+        placement: "after-solution",
+        images: [
+          {
+            src: stDoDashboard,
+            alt: "DO dashboard showing amount due, Pay Now, Review Plans & Perks, and the plan PIN module",
+          },
+          {
+            src: stDoBeforeAfterCheckout,
+            alt: "Four legacy checkout screens fanned out next to the single DO Mini Cart review screen",
+            caption:
+              "Perks, Auto Pay, cart, and checkout, folded into one review screen.",
+          },
+          {
+            src: stDoMiniCart,
+            alt: "DO Mini Cart review screen and its scrolled payment section",
+          },
+          {
+            src: stDoRefillPlp,
+            alt: "Three refill PLP states showing plan tabs, the plan duration dropdown, and the sticky selected-plan summary",
+          },
+        ],
+      },
+    ],
 
     // 2. Project Metadata
     role: "Senior Product Designer",
@@ -59,7 +102,7 @@ export const caseStudies: CaseStudy[] = [
 
     // 3. TL;DR
     tldr: [
-      "Cut single-line refill from a scattered, multi-page legacy flow down to 2 to 3 steps, dashboard to Mini Cart",
+      "Cut single-line refill from eight legacy screens (login to confirmation) down to 2 to 3 steps, dashboard to Mini Cart",
       "Moved PIN redemption from a buried device-details CTA to a dashboard-level entry point for the ~50% of customers still using physical PINs",
       "Replaced a forced, separate plan-comparison screen with an in-flow filter for 7-day and multi-month plans on the refill PLP",
     ],
@@ -86,6 +129,12 @@ export const caseStudies: CaseStudy[] = [
         title: "PIN Redemption Was Nearly Invisible",
         description:
           "Buried inside device details, a small CTA for an action half of customers relied on, that then dropped them into a separate account-or-PIN screen with manual entry and a captcha. A 2025 Quantum Metrics study put conversion on that legacy screen at roughly 47.6%, a 52% drop-off.",
+      },
+      {
+        icon: "chart",
+        title: "Refill Took Eight Screens",
+        description:
+          "Login, dashboard, plan list, perks, Auto Pay enrollment, cart, checkout, confirmation. Five of those sat between the dashboard and a finished refill, for a customer who usually just wanted to keep the plan they already had.",
       },
       {
         icon: "shield",
@@ -123,6 +172,12 @@ export const caseStudies: CaseStudy[] = [
           "I placed PIN redemption directly on the dashboard, not folded into a secondary flow. DO's broader direction leaned digital-first, and other brands in the migration didn't carry the same PIN dependency. But internal data showed roughly half of Straight Talk's customers still redeem with physical cards, so building around an idealized, more digital customer would have buried a primary action for half the base.",
           "Nobody asked for that placement specifically; I proposed it based on the usage data rather than the flow assumptions carried over from the blueprint.",
         ],
+        image: {
+          src: stDoBeforeAfterDashboard,
+          alt: "Legacy dashboard with no PIN option next to the DO dashboard with a Redeem Plan PIN module",
+          caption:
+            "Before: no PIN entry on the dashboard. After: Redeem Plan PIN sits right under Pay Now.",
+        },
       },
       {
         title: "Make a forced requirement do double duty",
@@ -136,12 +191,18 @@ export const caseStudies: CaseStudy[] = [
           "The refill PLP was built on top of the agency's existing Shop PLP rather than from scratch. Shopping for a new plan and refilling an existing one are different jobs, but the underlying components were sound.",
           "The real work was adjusting them: adding a dropdown to filter 7-day and multi-month plans that the legacy flow forced into a separate screen, and increasing 7-day plan visibility per a business call to promote it more broadly given how well it was performing.",
         ],
+        image: {
+          src: stDoBeforeAfterRefillPlp,
+          alt: "Legacy refill plan carousel next to the DO refill PLP with a plan duration dropdown",
+          caption:
+            "Before: one plan at a time in a carousel. After: the Shop PLP, adjusted for refill with a plan duration filter.",
+        },
       },
     ],
 
     // 8. The Solution
     solution:
-      "The full flow was rebuilt from the ground-up journey map: single-line refill in 2 to 3 steps, dashboard straight through to Mini Cart, with a sticky, dynamically updating current-plan summary so customers never lose track of what they have while they compare.",
+      "The full flow was rebuilt from the ground-up journey map: single-line refill in 2 to 3 steps, dashboard straight through to Mini Cart, with perks, Auto Pay, cart, and checkout folded into one review screen, and a sticky, dynamically updating current-plan summary so customers never lose track of what they have while they compare.",
     solutionCards: [
       {
         icon: "target",
