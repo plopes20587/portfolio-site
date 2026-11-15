@@ -316,7 +316,7 @@ export const caseStudies: CaseStudy[] = [
     title: "KFC",
     blurb:
       "Simplifying the product detail page to reduce friction in the ordering flow, making customization faster and clearer without disrupting familiar patterns.",
-    tags: ["Food & Beverage", "Product Customization", "Ordering"],
+    tags: ["Food Ordering", "Product Customization", "User Research"],
     metrics: [
       {
         label: "task success rate across all platforms",
