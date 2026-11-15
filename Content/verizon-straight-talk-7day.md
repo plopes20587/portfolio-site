@@ -1,6 +1,6 @@
 # Straight Talk 7-Day Bridge Plan
 
-**Tags:** B2C · eCommerce · Customer Journeys
+**Tags:** Customer Retention · Payment Flexibility · Plan Choice
 **Role:** Senior Product Designer
 **Client:** Straight Talk (Verizon Value Organization)
 **Timeline:** Multi-phase rollout · Launched July 2025

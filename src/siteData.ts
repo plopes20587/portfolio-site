@@ -464,7 +464,7 @@ export const caseStudies: CaseStudy[] = [
     title: "Straight Talk",
     blurb:
       "A short-term plan for prepaid customers a few days short of payday, framed as a bridge rather than a downgrade, so they could stay connected without committing to a full monthly plan.",
-    tags: ["Fintech-Adjacent", "Payment Flexibility", "Plan Choice"],
+    tags: ["Customer Retention", "Payment Flexibility", "Plan Choice"],
     metrics: [
       {
         label: "bridge plan redemptions in the first three months",
