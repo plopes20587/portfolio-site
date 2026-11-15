@@ -32,7 +32,7 @@ export const caseStudies: CaseStudy[] = [
     title: "Straight Talk Digital Obsessed",
     blurb:
       "Rebuilding single-line refill for Straight Talk's move to Verizon's DO platform, from eight legacy screens to 2 to 3 steps.",
-    tags: ["Subscription Commerce", "Platform Migration", "Checkout"],
+    tags: ["Checkout", "Repeat Purchase", "Platform Migration"],
     metrics: [
       {
         label: "conversion on the legacy PIN screen (2025 Quantum Metrics study)",
