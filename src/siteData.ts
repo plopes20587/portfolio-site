@@ -32,7 +32,7 @@ export const caseStudies: CaseStudy[] = [
     title: "Straight Talk Digital Obsessed",
     blurb:
       "Rebuilding single-line refill for Straight Talk's move to Verizon's DO platform, from eight legacy screens to 2 to 3 steps.",
-    tags: ["Checkout", "Repeat Purchase", "Platform Migration"],
+    tags: ["Checkout", "Subscription", "Platform Migration"],
     metrics: [
       {
         label: "conversion on the legacy PIN screen (2025 Quantum Metrics study)",
@@ -222,7 +222,7 @@ export const caseStudies: CaseStudy[] = [
     title: "SeneGence",
     blurb:
       "Redesigning an e-commerce platform for customers and distributors, simplifying navigation, product discovery, and checkout across web and mobile.",
-    tags: ["DTC E-Commerce", "Conversion", "Beauty & Cosmetics"],
+    tags: ["Full Funnel", "DTC E-Commerce", "Redesign"],
     metrics: [
       { label: "conversions within 6 months", value: "80K+" },
       { label: "in revenue within 6 months of launch", value: "$7M+" },
@@ -316,7 +316,7 @@ export const caseStudies: CaseStudy[] = [
     title: "KFC",
     blurb:
       "Simplifying the product detail page to reduce friction in the ordering flow, making customization faster and clearer without disrupting familiar patterns.",
-    tags: ["Food Ordering", "Product Customization", "User Research"],
+    tags: ["Product Page", "Food Ordering", "User Research"],
     metrics: [
       {
         label: "task success rate across all platforms",
@@ -464,7 +464,7 @@ export const caseStudies: CaseStudy[] = [
     title: "Straight Talk",
     blurb:
       "A short-term plan for prepaid customers a few days short of payday, framed as a bridge rather than a downgrade, so they could stay connected without committing to a full monthly plan.",
-    tags: ["Customer Retention", "Payment Flexibility", "Plan Choice"],
+    tags: ["Retention", "Subscription", "New Product Launch"],
     metrics: [
       {
         label: "bridge plan redemptions in the first three months",
@@ -628,7 +628,7 @@ export const caseStudies: CaseStudy[] = [
     title: "Cellebrite",
     blurb:
       "Redesigning a dense B2B marketing site, restructuring content hierarchy and navigation so enterprise users could understand complex forensics offerings and find what they needed.",
-    tags: ["B2B", "Marketing Site", "Design Systems"],
+    tags: ["Acquisition", "B2B SaaS", "Design System"],
     metrics: [
       { label: "increase in page views", value: "26%" },
       { label: "reduction in bounce rate", value: "62%" },
