@@ -8,6 +8,7 @@ import kfcHeroImage from "../assets/images/kfc-pdp-redesign/KFC-CaseStudyHero.pn
 import senegenceHeroImage from "../assets/images/senegence-redesign/SG-CaseStudyHero.png";
 import cellebriteHeroImage from "../assets/images/cellebrite-website/Cellebrite-CaseStudyHero.png";
 import stDoMigrationThumbnail from "../assets/images/verizon-straight-talk-DO/ST-DO-Migration-CardThumbnail.png";
+import stDoMigrationHeroImage from "../assets/images/verizon-straight-talk-DO/ST-DO-CaseStudyHero.png";
 
 /**
  * Project configuration type
@@ -42,8 +43,8 @@ const DEFAULT_CONFIG: ProjectConfig = {
  */
 const projectConfigs: Record<string, ProjectConfig> = {
   "kfc-pdp-redesign": {
-    gradientFrom: "#191230",
-    gradientTo: "#7F5AF0",
+    gradientFrom: "#E27617",
+    gradientTo: "#EB2A2A",
     gridPatternUrl: "/images/grid-pattern.png",
     thumbnail: kfcThumbnail,
     heroImage: kfcHeroImage,
@@ -63,10 +64,11 @@ const projectConfigs: Record<string, ProjectConfig> = {
     heroImage: cellebriteHeroImage,
   },
   "straight-talk-do-migration": {
-    gradientFrom: "#7C2D12",
-    gradientTo: "#F97316",
+    gradientFrom: "#191230",
+    gradientTo: "#7F5AF0",
     gridPatternUrl: "/images/grid-pattern.png",
     thumbnail: stDoMigrationThumbnail,
+    heroImage: stDoMigrationHeroImage,
   },
   "senegence-redesign": {
     gradientFrom: "#002A30",

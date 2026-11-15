@@ -24,7 +24,7 @@ export const caseStudies: CaseStudy[] = [
     slug: "straight-talk-do-migration",
     title: "Straight Talk Digital Obsessed",
     blurb:
-      "Rebuilding single-line refill for Straight Talk's move to Verizon's unified DO platform, turning a scattered, multi-page legacy flow with no clear entry point into a 2 to 3 step journey from dashboard to Mini Cart.",
+      "Rebuilding single-line refill for Straight Talk's move to Verizon's DO platform, from a scattered multi-page flow to 2 to 3 steps.",
     tags: ["B2C", "eCommerce", "Platform Migration"],
     metrics: [
       {
