@@ -218,6 +218,139 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     // 1. Hero Section
+    slug: "walmart-family-mobile-do-migration",
+    title: "Walmart Family Mobile Digital Obsessed",
+    blurb:
+      "Designing single-line activation and the order confirmation page for Walmart Family Mobile's move to Verizon's DO platform, so customers leave with a working phone.",
+    tags: ["B2C", "eCommerce", "Platform Migration"],
+    // No metrics yet: the project hasn't launched
+    metricsSubtitle:
+      "This project hasn't launched, so there are no results to report. Engineering build starts in early 2027, and commercial launch is set for June 2027. After launch I'll watch how many customers finish activation in one session, how many reach a working phone without contacting support, and how often customers open the SIM install accordions.",
+
+    // 2. Project Metadata
+    role: "Senior Product Designer",
+    client: "Walmart Family Mobile (Verizon Value Organization)",
+    timeline: "Phase 1 handoff Nov 2026 · Launch June 2027",
+    platform: "Web, Responsive Web",
+
+    // 3. TL;DR
+    tldr: [
+      "Single-line activation covers branded phones, bring-your-own devices, eSIM, and physical SIM in one flow, with edge cases mapped before engineering handoff",
+      "The confirmation page opens with one instruction: restart your phone",
+      "Phase 1 designs were handed to engineering in November 2026, with build starting in early 2027 and commercial launch set for June 2027. Results aren't in yet.",
+    ],
+
+    // 4. My Role + Core Contributions
+    roleDescription:
+      "I was one of several designers on the initiative. I owned single-line activation and the order confirmation page, and I'm now designing single-line refill. The tension in my part was simple: the business wanted the confirmation page to sell, and the customer needed it to say one thing.",
+    coreContributions: [
+      "Using the device IMEI to decide the activation path, so branded phone buyers never see a SIM choice they don't need",
+      "Splitting bring-your-own-device activation into eSIM download or SIM kit order after a compatibility check",
+      "Mapping every use case and edge case for single-line activation, not only the clean path",
+      "Keeping promotional banners off the top of the confirmation page",
+      "Collapsing SIM install instructions into accordions that engineering approved",
+      "Hiding line-level details from guest users to meet CPNI privacy rules",
+    ],
+
+    // 5. The Challenge
+    challenge:
+      "Walmart Family Mobile was moving from a standalone prepaid experience onto Verizon's DO platform, on a fixed engineering handoff in November 2026. At the same time, the team was launching Connected Family plans at $48.88 and $58.88, each with its own perks: a Walmart+ membership, Walmart Cash, a parental safety app, and free home internet on the higher tier. Activation had to carry those benefits without slowing down someone who just wanted a working phone. It also had to serve two kinds of device and two kinds of SIM, and the confirmation page had to satisfy marketing, content, legal, and engineering without losing the customer's next step.",
+
+    // 6. The Problem
+    problemBreakdown: [
+      {
+        title: "Activation Was a Long Sequential Loop",
+        description:
+          "The legacy flow ran about 25 pages once a customer set up several devices, and every page was another chance to quit before the phone worked.",
+      },
+      {
+        title: "Two Hardware Paths, One Flow",
+        description:
+          "Branded phones ship with a SIM already paired to the device. Bring-your-own phones need a compatibility check and a SIM choice. One flow had to serve both without asking branded customers anything extra.",
+      },
+      {
+        title: "Edge Cases Decided Whether Activation Worked",
+        description:
+          "The clean path was the easy part. Whether a customer left with a working phone depended on what happened when a step didn't go as planned.",
+      },
+      {
+        title: "New Plans Added Steps",
+        description:
+          "The $58.88 plan includes home internet, which depends on the customer's address, so activation needed a qualification check the old flow never had. Walmart Cash, AutoPay, and the safety app each wanted a moment too.",
+      },
+      {
+        title: "The Confirmation Page Had Too Many Jobs",
+        description:
+          "Stakeholders asked for promo banners, cloud storage offers, reward prompts, router tips, and full eSIM install guides on one screen. The customer needed to restart their phone.",
+      },
+    ],
+
+    // 7. Approach
+    approach: [
+      {
+        title: "Let the hardware pick the path",
+        paragraphs: [
+          "I used the IMEI as the fork. A branded phone has a SIM already paired to it, so the flow detects it and skips SIM selection. A bring-your-own phone gets a compatibility check first, then a choice between an instant eSIM download or a SIM kit by mail.",
+        ],
+      },
+      {
+        title: "Put each plan benefit where the customer can act on it",
+        paragraphs: [
+          "Selecting the $58.88 plan triggers a home internet address check, with saved addresses one tap away, so customers learn whether the perk applies to them before they pay. The rest of the benefits wait until the phone works, and show up on the confirmation page.",
+        ],
+      },
+      {
+        title: "Treated \"restart your phone\" as job one",
+        paragraphs: [
+          "Customer experience leadership set the principle that people should walk away with an activated phone. I turned it into a layout rule: the restart alert and order status own the top of the page, and nothing sits above them.",
+        ],
+      },
+      {
+        title: "Kept promos out of the top slot",
+        paragraphs: [
+          "Promotional placements wanted the most visible spot on the page. I moved them into a lower container with the account setup tasks, and they disappear if the customer has already enrolled.",
+        ],
+      },
+      {
+        title: "Split what customers have from what they can do",
+        paragraphs: [
+          "Perks already included in the plan, like the Walmart+ membership, sit in one container. Optional tasks, like AutoPay, sit in another. People could see what they'd paid for without mistaking it for an upsell.",
+        ],
+      },
+      {
+        title: "Hid the long instructions",
+        paragraphs: [
+          "Physical SIM and eSIM setup steps are long and only half the customers need each. I put them in collapsible accordions, and engineering approved the pattern.",
+        ],
+      },
+    ],
+
+    // 8. The Solution
+    solution:
+      "A confirmation page with a hierarchy: restart alert and receipt first, included benefits second, account setup tasks and offers third, install steps collapsed at the bottom. Privacy is built in. Guest and unauthenticated views hide line-level identifiers, and router placement tips show only for new home internet activations, not routine refills.",
+    solutionCards: [
+      {
+        icon: "target",
+        title: "One Flow, Two Hardware Paths",
+        description:
+          "IMEI detection routes branded phones straight through and sends bring-your-own phones to eSIM or SIM kit.",
+      },
+      {
+        icon: "shield",
+        title: "Every Outcome Has a Screen",
+        description:
+          "I mapped the use cases and edge cases so engineering handed off with states, not guesses.",
+      },
+      {
+        icon: "lightning",
+        title: "Restart Comes First",
+        description:
+          "The restart instruction and order status own the top of the confirmation page. Everything else sits below.",
+      },
+    ],
+  },
+  {
+    // 1. Hero Section
     slug: "senegence-redesign",
     title: "SeneGence",
     blurb:

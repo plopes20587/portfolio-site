@@ -70,6 +70,13 @@ const projectConfigs: Record<string, ProjectConfig> = {
     thumbnail: stDoMigrationThumbnail,
     heroImage: stDoMigrationHeroImage,
   },
+  // Images not exported yet: card and hero fall back to the gradient
+  "walmart-family-mobile-do-migration": {
+    gradientFrom: "#041E42",
+    gradientTo: "#0071DC",
+    gridPatternUrl: "/images/grid-pattern.png",
+    thumbnail: "",
+  },
   "senegence-redesign": {
     gradientFrom: "#002A30",
     gradientTo: "#00D3F2",
