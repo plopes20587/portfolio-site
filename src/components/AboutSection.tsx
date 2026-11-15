@@ -6,8 +6,6 @@ type AboutStat = {
   iconSrc: string;
   value: string;
   label: string;
-  gridArea: string;
-  iconColor?: "royal-purple" | "cyan" | "default";
 };
 
 const AboutSection = () => {
@@ -15,43 +13,30 @@ const AboutSection = () => {
     {
       iconSrc: icons["years-experience"],
       value: "10+",
-      label: "Years of Experience",
-      gridArea: "1 / 1",
-      iconColor: "default",
+      label: "Years designing products",
     },
     {
-      iconSrc: icons["projects-completed"],
-      value: "50+",
-      label: "Projects Delivered",
-      gridArea: "1 / 2",
-      iconColor: "default",
+      iconSrc: icons["bridge-link"],
+      value: "~97K",
+      label: "Bridge plan redemptions in 3 months",
     },
     {
-      iconSrc: icons["happy-clients"],
-      value: "20+",
-      label: "Happy Clients",
-      gridArea: "2 / 1",
-      iconColor: "default",
+      iconSrc: icons["arrow-up-circle"],
+      value: "$7M+",
+      label: "SeneGence e-commerce revenue in 6 months",
     },
     {
-      iconSrc: icons["products-launched"],
-      value: "20+",
-      label: "Products Launched",
-      gridArea: "2 / 2",
-      iconColor: "default",
+      iconSrc: icons.lightning,
+      value: "20%",
+      label: "Less task time in KFC usability testing",
     },
   ];
 
   return (
-    <SectionWrapper
-      id="about"
-      maxWidth="1320"
-      padding="large"
-      className="py-[var(--spacing-80)]"
-    >
+    <SectionWrapper id="about">
       {/* Section Header */}
       <div className="mb-[var(--spacing-40)] text-center">
-        <h2>a bit About me</h2>
+        <h2>About me</h2>
       </div>
 
       {/* Two Column Layout */}
@@ -82,61 +67,62 @@ const AboutSection = () => {
           {/* Bio Text */}
           <div className="flex flex-col gap-4">
             <p>
-              I'm a senior product designer with a focus on e-commerce and
-              digital shopping. Over the past ten years, I've worked on product
-              pages, checkout flows, and customer journeys for brands like
-              Verizon, KFC, and SeneGence.
+              Right now I'm at Verizon, designing how customers across its value
+              brands shop, pay, and get back on track when money is tight.
+              Before that I was a lead product designer at Photon, where I
+              led SeneGence's e-commerce redesign and ran the research and
+              testing behind KFC's product page redesign.
             </p>
             <br />
             <div>
               <p className="mb-0">
-                I like keeping things simple. My approach usually starts with
-                understanding how people shop or move through a flow, then
-                figuring out how to make that experience feel smoother and more
-                predictable. AI has become a helpful part of my workflow. It
-                lets me explore directions faster, play with variations, and get
-                clearer on what will actually help users.
+                I start by mapping how people move through a flow today, before
+                I redesign anything. After that, most of the work is tradeoffs.
+                A plan the business doesn't want to promote but some customers
+                really need. A legal label someone wants moved off the main
+                screen. The job is making those calls and getting the team
+                behind them. I also mentor junior designers.
+              </p>
+              <br />
+              <p className="mb-0">
+                Next, I want to bring that work to consumer products in travel,
+                gaming, entertainment, and e-commerce.
               </p>
               <br />
               <p>
-                When I'm not working, I'm probably traveling, working remotely
-                somewhere warm, or finding a good coffee spot.
+                When I'm not designing, I'm probably traveling, working remotely
+                from somewhere warm, training MMA or playing video games.
               </p>
             </div>
           </div>
 
           {/* Stats Grid */}
-          <div className="grid h-full w-full grid-cols-[repeat(2,_minmax(0px,_1fr))] grid-rows-[repeat(2,_fit-content(100%))] gap-[var(--spacing-24)]">
+          <div className="grid w-full grid-cols-2 gap-[var(--spacing-24)]">
             {aboutStats.map((stat) => (
               <div
                 key={stat.label}
-                className="flex flex-col items-start gap-[var(--spacing-8)] rounded-[var(--radius-16)] border border-solid border-[var(--color-elements-pills-primary-border)] bg-[var(--color-elements-pills-primary-background)] p-[var(--spacing-24)]"
-                style={{ gridArea: stat.gridArea }}
+                className="flex flex-row items-center gap-[var(--spacing-16)] rounded-[var(--radius-16)] border border-solid border-[var(--color-elements-pills-primary-border)] bg-[var(--color-elements-pills-primary-background)] p-[var(--spacing-24)]"
               >
                 {/* Icon Container */}
-                <div className="flex size-[48px] items-center justify-center rounded-full border border-solid border-[var(--color-elements-pills-primary-border)] bg-[var(--color-transparent-royal-purple-25)]">
+                <div className="flex size-[48px] shrink-0 items-center justify-center rounded-full border border-solid border-[var(--color-elements-pills-primary-border)] bg-[var(--color-transparent-royal-purple-25)]">
+                  {/* Decorative: the label next to it already says what the stat is */}
                   <img
                     src={stat.iconSrc}
-                    alt={stat.label}
-                    className="size-[24px]"
-                    style={{
-                      filter:
-                        stat.iconColor === "cyan"
-                          ? "brightness(0) saturate(100%) invert(79%) sepia(45%) saturate(1234%) hue-rotate(130deg) brightness(95%) contrast(95%)"
-                          : stat.iconColor === "default"
-                            ? "brightness(0) saturate(100%) invert(100%)"
-                            : "brightness(0) saturate(100%) invert(48%) sepia(95%) saturate(1779%) hue-rotate(235deg) brightness(97%) contrast(93%)",
-                    }}
+                    alt=""
+                    className="size-[24px] brightness-0 invert"
                   />
                 </div>
-                {/* Stat Value */}
-                <p className="text-[20px] font-semibold leading-[var(--line-height-body)] text-[var(--color-text-body)]">
-                  {stat.value}
-                </p>
-                {/* Stat Label */}
-                <p className="text-[16px] leading-[var(--line-height-body)] text-[var(--color-text-body)]">
-                  {stat.label}
-                </p>
+                {/* Stat Text - value stacked over label, right of the icon */}
+                <div className="flex flex-col gap-[var(--spacing-4)]">
+                  {/* Stat Value */}
+                  <p className="text-[20px] font-semibold leading-[var(--line-height-body)] text-[var(--color-text-body)]">
+                    {stat.value}
+                  </p>
+                  {/* Stat Label */}
+                  <p className="text-[16px] leading-[var(--line-height-body)] text-[var(--color-text-body)]">
+                    {stat.label}
+                  </p>
+                </div>
               </div>
             ))}
           </div>

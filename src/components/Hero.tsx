@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import HeroStarfieldCanvas from "./HeroStarfieldCanvas";
 import Meteors from "./meteors";
 import { icons } from "../lib/iconMappings";
+import { CONTACT_EMAIL } from "../siteData";
 
 const Hero = () => {
   const socialLinks = [
@@ -76,7 +77,7 @@ const Hero = () => {
       </div>
 
       {/* Hero Content - positioned per Figma: x=64, y=357 */}
-      <div className="relative mx-auto max-w-[1320px] px-24 pt-[80px] pb-[80px] md:pt-[357px] md:pb-24">
+      <div className="relative mx-auto max-w-[1320px] px-24 pb-[80px] pt-[80px] md:pb-24 md:pt-[357px]">
         <div className="flex flex-col gap-[40px]">
           {/* Title Section */}
           <div className="flex flex-col gap-[16px]">
@@ -86,7 +87,7 @@ const Hero = () => {
               transition={{ duration: 0.6, ease: "easeOut" }}
               className="leading-none"
             >
-              PRODUCT DESIGNER
+              SENIOR PRODUCT DESIGNER
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 10 }}
@@ -94,10 +95,11 @@ const Hero = () => {
               transition={{ duration: 0.6, ease: "easeOut", delay: 0.1 }}
               className="max-w-[570px]"
             >
-              Good design happens when the experience speaks the customer's
-              language. With the right balance of structure, research, and a bit
-              of AI in the early stages, the journey becomes smoother and easier
-              to follow.
+              Give me a clear problem and no set path, and I'll own it through
+              launch. I've spent more than 10 years designing consumer products,
+              mostly the moments where people decide whether to commit: buying,
+              signing up, choosing a plan. I've worked as a design lead, and I
+              write enough React to ship my own work.
             </motion.p>
           </div>
 
@@ -108,11 +110,8 @@ const Hero = () => {
             transition={{ duration: 0.6, ease: "easeOut", delay: 0.2 }}
             className="flex items-start"
           >
-            <a
-              href="mailto:design@patlopes.com"
-              className="button-primary h-[50px]"
-            >
-              Lets talk
+            <a href={CONTACT_EMAIL} className="button-primary h-[50px]">
+              Let's talk
               <img src={icons["arrow-right"]} alt="" className="h-5 w-5" />
             </a>
           </motion.div>
