@@ -35,28 +35,25 @@ export const caseStudies: CaseStudy[] = [
     tags: ["B2C", "eCommerce", "Platform Migration"],
     metrics: [
       {
-        label:
-          "conversion on the legacy PIN redemption screen, a 52% drop-off, per a 2025 Quantum Metrics study",
-        value: "~47.6%",
+        label: "conversion on the legacy PIN screen (2025 Quantum Metrics study)",
+        value: "47.6%",
       },
       {
         label:
-          "steps from dashboard to Mini Cart, down from eight legacy screens",
+          "refill completion lift at Total Wireless, 45.6% to 54%, after moving to DO",
+        value: "+840 bps",
+      },
+      {
+        label: "steps from the dashboard, down from 8 screens",
         value: "2–3",
       },
       {
-        label:
-          "of customers still redeem with physical PIN cards, now served by a dashboard-level entry point",
+        label: "of customers now start PIN redemption from the dashboard",
         value: "~50%",
-      },
-      {
-        label:
-          "refill completion lift at Total Wireless, the first brand through the same DO rebuild",
-        value: "+840 bps",
       },
     ],
     metricsSubtitle:
-      "Straight Talk's DO refill flow hadn't launched at time of writing, so impact combines a confirmed legacy baseline with a benchmark from Total Wireless, the first brand through the same migration, with a comparable or stronger lift expected.",
+      "Straight Talk's DO refill flow hadn't launched at time of writing. The benchmark comes from Total Wireless, the first brand through the same migration, and Straight Talk is expected to match or beat it.",
     imageSections: [
       {
         placement: "after-problem",
@@ -102,75 +99,72 @@ export const caseStudies: CaseStudy[] = [
 
     // 3. TL;DR
     tldr: [
-      "Cut single-line refill from eight legacy screens (login to confirmation) down to 2 to 3 steps, dashboard to Mini Cart",
-      "Moved PIN redemption from a buried device-details CTA to a dashboard-level entry point for the ~50% of customers still using physical PINs",
-      "Replaced a forced, separate plan-comparison screen with an in-flow filter for 7-day and multi-month plans on the refill PLP",
+      "Refill went from 8 screens to 2 to 3 steps from the dashboard",
+      "PIN redemption moved from a buried CTA to the dashboard, for the ~50% of customers who use PIN cards",
+      "7-day and multi-month plans filter in the plan list instead of on a separate screen",
     ],
 
     // 4. My Role + Core Contributions
     roleDescription:
-      "My scope was single-line refill and its refill-specific PLP in Sprint C, plus the step-up and step-down change-plan flows in Sprint D. The core tension throughout Sprint C: make refill faster without shortchanging the meaningful share of customers still on physical PINs, and absorb a brand-new forced-login requirement into a flow that used to ask for nothing at all.",
+      "I owned single-line refill and the refill plan listing page in Sprint C, plus the step-up and step-down change-plan flows in Sprint D, on web and responsive web. The job was making refill faster without losing the half of customers still on PIN cards, while adding a login step the old flow never had.",
     coreContributions: [
-      'Placed the PIN redemption entry point directly beneath "Pay Now" and "Review Plans & Perks" on the dashboard, based on internal usage data rather than DO\'s default digital-first assumptions',
-      "Mapped the entire legacy refill journey end to end before designing a single screen, a method the team later reused to scope multi-line refill",
-      "Adapted the outside agency's Shop PLP into a refill-specific PLP, adding a dropdown to filter 7-day and multi-month plans that the legacy flow had forced into a separate screen",
-      "Designed the sticky, dynamically updating current-plan summary that anchors customers to what they have while they compare",
-      "Recommended three dashboard entry points mapped to refill, change plan, and PIN redemption, timed to absorb a new forced-login requirement the business needed for attribution",
+      "Where PIN redemption lived, moving it from device details to the dashboard",
+      "A full map of the legacy refill journey, which showed what to cut and later scoped multi-line refill",
+      "Three dashboard entry points (refill, change plan, redeem PIN) so the new forced login led somewhere useful",
+      "A refill version of the agency's Shop PLP, with a plan duration filter for 7-day and multi-month plans",
+      "A sticky summary that keeps the customer's current plan in view while they compare",
     ],
 
     // 5. The Challenge
     challenge:
-      "Straight Talk was moving onto Verizon's shared DO architecture, and refill was one of the first flows through the pipeline. There was no existing DO reference for a brand where physical PIN cards were still a primary payment method, so the redesign couldn't just inherit patterns built for other, more digitally-native brands. It had to work for a customer base that skewed older and less digital, on a fixed June deadline with two-week sprint cycles for review and approval.",
+      "Straight Talk was moving to Verizon's shared DO platform on a fixed June deadline, with two-week sprints for review. None of the other DO brands depended on PIN cards, so I had no existing pattern to borrow for one of Straight Talk's most-used payment methods.",
 
     // 6. The Problem
     problemBreakdown: [
       {
         icon: "target",
-        title: "PIN Redemption Was Nearly Invisible",
+        title: "PIN Redemption Lost Half Its Customers",
         description:
-          "Buried inside device details, a small CTA for an action half of customers relied on, that then dropped them into a separate account-or-PIN screen with manual entry and a captcha. A 2025 Quantum Metrics study put conversion on that legacy screen at roughly 47.6%, a 52% drop-off.",
+          "The CTA sat inside device details and led to a separate screen with manual entry and a captcha. A 2025 Quantum Metrics study measured 47.6% conversion on that screen, a 52% drop-off, from a mix of UX and backend issues.",
       },
       {
         icon: "chart",
         title: "Refill Took Eight Screens",
         description:
-          "Login, dashboard, plan list, perks, Auto Pay enrollment, cart, checkout, confirmation. Five of those sat between the dashboard and a finished refill, for a customer who usually just wanted to keep the plan they already had.",
+          "Login, dashboard, plan list, perks, Auto Pay, cart, checkout, confirmation. Five of them stood between the dashboard and a finished refill, even for customers keeping the same plan.",
       },
       {
         icon: "shield",
-        title: "No Single Entry Point for Refill",
+        title: "No Single Place to Start",
         description:
-          "Refill, plan changes, and PIN redemption each lived behind separate, buried sub-page CTAs.",
+          "Refill, plan changes, and PIN redemption each sat behind a different sub-page.",
       },
       {
         icon: "lightning",
-        title: "Plan Comparison Was a Dead End",
+        title: "No Way to Filter Plans",
         description:
-          "No way to filter 7-day or multi-month plans in flow, just a forced separate screen, and 7-day plans were kept hidden despite strong performance.",
+          "7-day and multi-month plans lived on a separate screen, and 7-day plans stayed hidden despite strong performance.",
       },
       {
         icon: "alert",
-        title: "Customers Couldn't Tell What Plan They Had",
+        title: "No Clear Current Plan",
         description:
-          "No persistent anchor once they started comparing options.",
+          "Once customers started comparing, they lost track of what they had.",
       },
     ],
 
     // 7. Approach
     approach: [
       {
-        title: "Map before you redesign",
+        title: "Mapped the whole journey first",
         paragraphs: [
-          "I mapped the entire legacy refill journey end to end before touching a single screen. Refill wasn't one flow, it was several disconnected paths depending on entry point (nav, dashboard, device details), and the fastest way to find real savings was to lay all of them side by side rather than redesign each screen in isolation.",
-          "That map is what turned a scattered, multi-page journey into 2 to 3 steps, and the same method carried over when the team scoped multi-line refill afterward.",
+          "Refill was several paths depending on where customers entered: nav, dashboard, or device details. Laying them side by side showed me which screens to cut, and got refill down to 2 to 3 steps.",
         ],
       },
       {
-        title:
-          "Design for the customer who's actually there, not the one DO assumed",
+        title: "Designed for the PIN customer",
         paragraphs: [
-          "I placed PIN redemption directly on the dashboard, not folded into a secondary flow. DO's broader direction leaned digital-first, and other brands in the migration didn't carry the same PIN dependency. But internal data showed roughly half of Straight Talk's customers still redeem with physical cards, so building around an idealized, more digital customer would have buried a primary action for half the base.",
-          "Nobody asked for that placement specifically; I proposed it based on the usage data rather than the flow assumptions carried over from the blueprint.",
+          "DO leaned digital-first and the other brands didn't rely on PIN cards. Straight Talk's data said half its customers did, so I proposed putting PIN redemption on the dashboard instead of in a secondary flow.",
         ],
         image: {
           src: stDoBeforeAfterDashboard,
@@ -180,16 +174,15 @@ export const caseStudies: CaseStudy[] = [
         },
       },
       {
-        title: "Make a forced requirement do double duty",
+        title: "Made forced login earn its place",
         paragraphs: [
-          "The business needed a new login requirement for attribution tracking it never had in the legacy flow, which meant adding a step to a journey I was simultaneously trying to shorten. Instead of just bolting login onto the existing flow, I paired it with three clearly mapped dashboard entry points, one each for refill, change plan, and PIN redemption, so the extra step also clarified where customers should go instead of just slowing them down.",
+          "The business needed login for attribution, which added a step I was trying to remove. I paired it with three dashboard entry points (refill, change plan, redeem PIN) so customers land where they need to go.",
         ],
       },
       {
-        title: "Reuse the system, adjust for the job",
+        title: "Reused the Shop PLP, adjusted for refill",
         paragraphs: [
-          "The refill PLP was built on top of the agency's existing Shop PLP rather than from scratch. Shopping for a new plan and refilling an existing one are different jobs, but the underlying components were sound.",
-          "The real work was adjusting them: adding a dropdown to filter 7-day and multi-month plans that the legacy flow forced into a separate screen, and increasing 7-day plan visibility per a business call to promote it more broadly given how well it was performing.",
+          "The agency's components held up, so I kept them. I added a plan duration dropdown for 7-day and multi-month plans, and gave 7-day plans more visibility after the business decided to promote them.",
         ],
         image: {
           src: stDoBeforeAfterRefillPlp,
@@ -202,25 +195,24 @@ export const caseStudies: CaseStudy[] = [
 
     // 8. The Solution
     solution:
-      "The full flow was rebuilt from the ground-up journey map: single-line refill in 2 to 3 steps, dashboard straight through to Mini Cart, with perks, Auto Pay, cart, and checkout folded into one review screen, and a sticky, dynamically updating current-plan summary so customers never lose track of what they have while they compare.",
+      "Refill in 2 to 3 steps: dashboard, an optional plan change, then Mini Cart, with perks, Auto Pay, and payment on one review screen. A sticky current-plan summary stays on screen and updates as customers switch plans.",
     solutionCards: [
       {
         icon: "target",
-        title: "Dashboard as the Single Entry Point",
-        description:
-          "Three entry points mapped to refill, change plan, and PIN redemption, replacing scattered sub-page CTAs.",
+        title: "Dashboard as Home Base",
+        description: "Three entry points: refill, change plan, redeem PIN.",
       },
       {
         icon: "shield",
-        title: "PIN Redemption Surfaced on the Dashboard",
+        title: "PIN Under Pay Now",
         description:
-          'Placed under "Pay Now" and "Review Plans & Perks" instead of buried in device details, directly serving the roughly 50% of customers still redeeming with physical PIN cards.',
+          "Customers start PIN redemption from the dashboard instead of digging through device details.",
       },
       {
         icon: "lightning",
-        title: "Refill PLP With In-Flow Plan Filtering",
+        title: "Plan Duration Filter",
         description:
-          "A dropdown for 7-day and multi-month plans in place of a forced separate screen, with increased 7-day visibility per business direction.",
+          "7-day and multi-month plans live in the same list as monthly.",
       },
     ],
   },
