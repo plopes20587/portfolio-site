@@ -222,7 +222,7 @@ export const caseStudies: CaseStudy[] = [
     title: "SeneGence",
     blurb:
       "Redesigning an e-commerce platform for customers and distributors, simplifying navigation, product discovery, and checkout across web and mobile.",
-    tags: ["DTC E-Commerce", "Beauty & Cosmetics", "Checkout"],
+    tags: ["DTC E-Commerce", "Conversion", "Beauty & Cosmetics"],
     metrics: [
       { label: "conversions within 6 months", value: "80K+" },
       { label: "in revenue within 6 months of launch", value: "$7M+" },
