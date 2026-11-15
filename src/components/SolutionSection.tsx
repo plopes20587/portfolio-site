@@ -65,14 +65,37 @@ const SolutionSection = ({
           })}
         </div>
 
-        {/* Image Showcase */}
+        {/* Image Showcase - one image keeps the original single layout, several form a 2-column grid */}
         {image && image.images.length > 0 && (
-          <div className="overflow-hidden rounded-16 border border-elements-pills-secondary-border">
-            <img
-              src={image.images[0].src}
-              alt={image.images[0].alt}
-              className="h-auto max-h-[860px] w-full max-w-[1146px] object-cover"
-            />
+          <div
+            className={
+              image.images.length === 1
+                ? "flex justify-center"
+                : "grid w-full gap-32 md:grid-cols-2"
+            }
+          >
+            {image.images.map((solutionImage, imageIndex) => (
+              <figure
+                key={`solution-image-${imageIndex}`}
+                className="flex flex-col items-center gap-16"
+              >
+                <div className="overflow-hidden rounded-16 border border-elements-pills-secondary-border">
+                  <img
+                    src={solutionImage.src}
+                    alt={solutionImage.alt}
+                    className="h-auto max-h-[860px] w-full max-w-[1146px] object-cover"
+                    loading="lazy"
+                  />
+                </div>
+                {solutionImage.caption && (
+                  <figcaption className="text-center">
+                    <p className="text-body text-text-body-500">
+                      {solutionImage.caption}
+                    </p>
+                  </figcaption>
+                )}
+              </figure>
+            ))}
           </div>
         )}
 

@@ -1,4 +1,5 @@
 import SectionWrapper from "./SectionWrapper";
+import ProblemImageGallery from "./ProblemImageGallery";
 import type { ApproachStep } from "../types";
 
 type ApproachSectionProps = {
@@ -42,6 +43,12 @@ const ApproachSection = ({ steps }: ApproachSectionProps) => {
                   </p>
                 ))}
               </div>
+              {/* Optional step image - spans both columns beneath the text */}
+              {step.image && (
+                <div className="md:col-span-2">
+                  <ProblemImageGallery images={[step.image]} />
+                </div>
+              )}
             </div>
           ))}
         </div>

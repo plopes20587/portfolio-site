@@ -3,7 +3,7 @@
 export type ImageItem = {
   src: string;
   alt: string;
-  /** Shown under after-problem and after-process images */
+  /** Shown under after-problem, after-process, after-solution, and approach step images */
   caption?: string;
   type?: "image" | "video";
 };
@@ -41,6 +41,8 @@ export type ApproachStep = {
   title: string;
   /** Each string renders as its own paragraph */
   paragraphs: string[];
+  /** Optional image shown full width beneath this step's text */
+  image?: ImageItem;
 };
 
 export type SolutionCard = {

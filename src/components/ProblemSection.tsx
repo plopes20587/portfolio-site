@@ -33,8 +33,9 @@ const ProblemSection = ({ items, imageSections }: ProblemSectionProps) => {
           <h2>The problem</h2>
         </motion.div>
 
-        {/* Problem Cards - equal heights on desktop */}
-        <div className="flex w-full flex-col gap-32 md:flex-row md:items-stretch">
+        {/* Problem Cards - wrap at 2 per row on tablet, max 3 per row on desktop.
+            A short last row stays centered, and cards in the same row match heights. */}
+        <div className="flex w-full flex-col gap-32 md:flex-row md:flex-wrap md:items-stretch md:justify-center">
           {items.map((item, index) => (
             <motion.div
               key={`${item.title}-${index}`}
@@ -46,7 +47,9 @@ const ProblemSection = ({ items, imageSections }: ProblemSectionProps) => {
                 delay: index * 0.1,
                 ease: "easeOut",
               }}
-              className="solution-card"
+              // Basis = row width minus gaps (32px each), divided by cards per row.
+              // grow-0 keeps a short last row from stretching wider than the rest.
+              className="solution-card md:grow-0 md:basis-[calc((100%-32px)/2)] lg:basis-[calc((100%-64px)/3)]"
             >
               <p className="text-body-lg font-semibold">{item.title}</p>
               <p>{item.description}</p>
