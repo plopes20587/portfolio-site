@@ -7,6 +7,7 @@ import verizonHeroImage from "../assets/images/verizon-straight-talk-7day/ST-7Da
 import kfcHeroImage from "../assets/images/kfc-pdp-redesign/KFC-CaseStudyHero.png";
 import senegenceHeroImage from "../assets/images/senegence-redesign/SG-CaseStudyHero.png";
 import cellebriteHeroImage from "../assets/images/cellebrite-website/Cellebrite-CaseStudyHero.png";
+import stDoMigrationThumbnail from "../assets/images/verizon-straight-talk-DO/ST-DO-Migration-CardThumbnail.png";
 
 /**
  * Project configuration type
@@ -65,8 +66,7 @@ const projectConfigs: Record<string, ProjectConfig> = {
     gradientFrom: "#7C2D12",
     gradientTo: "#F97316",
     gridPatternUrl: "/images/grid-pattern.png",
-    // No thumbnail/hero assets yet — card and hero render placeholders until images are added
-    thumbnail: "",
+    thumbnail: stDoMigrationThumbnail,
   },
   "senegence-redesign": {
     gradientFrom: "#002A30",
